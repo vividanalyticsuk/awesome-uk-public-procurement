@@ -67,6 +67,7 @@ Canonical registers used to resolve UK contracting authorities and winning suppl
 - [Spend Network](https://spendnetwork.com/) - UK public-sector spending and procurement data research organisation.
 - [mySociety](https://www.mysociety.org/) - UK civic-tech non-profit publishing open parliamentary and public-accountability tools.
 - [Tussell](https://www.tussell.com/) - UK public-sector market intelligence platform covering government contracts and spend.
+- [Alertadata](https://alertadata.com/custom-alerts?ref=github-awesome-uk-public-procurement) - Find a Tender notices, planned procurements and contract awards (CPV, value, deadline, buyer, supplier) refreshed daily through an Apify API and an MCP server; custom alerts on request.
 
 ## Contributing
 
