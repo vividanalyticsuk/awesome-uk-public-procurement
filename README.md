@@ -23,7 +23,6 @@ A curated list of official UK public-procurement portals, Open Contracting Data 
 - [Sell2Wales](https://www.sell2wales.gov.wales/) - Official Welsh Government procurement portal publishing monthly OCDS notice exports.
 - [eTendersNI](https://etendersni.gov.uk/) - Official Northern Ireland public-sector e-tendering portal.
 - [Crown Commercial Service (CCS)](https://www.crowncommercial.gov.uk/) - UK Government central buying organisation operating major public-sector frameworks (G-Cloud, Digital Outcomes, Technology Products).
-- [UK Tenders Scraper](https://apify.com/publicrecords/uk-find-a-tender-scraper) - UK government tenders from Find a Tender and Contracts Finder: buyer, value, deadline (Apify Actor, API + MCP).
 
 ## Open Contracting Standards & Open-Source Tooling
 
@@ -68,7 +67,8 @@ Canonical registers used to resolve UK contracting authorities and winning suppl
 - [Spend Network](https://spendnetwork.com/) - UK public-sector spending and procurement data research organisation.
 - [mySociety](https://www.mysociety.org/) - UK civic-tech non-profit publishing open parliamentary and public-accountability tools.
 - [Tussell](https://www.tussell.com/) - UK public-sector market intelligence platform covering government contracts and spend.
-- [Alertadata](https://alertadata.com/custom-alerts?ref=github-awesome-uk-public-procurement) - Find a Tender notices, planned procurements and contract awards (CPV, value, deadline, buyer, supplier) refreshed daily through an Apify API and an MCP server; custom alerts on request.
+- [Alertadata](https://alertadata.com/) - Find a Tender notices, planned procurements and contract awards (CPV, value, deadline, buyer, supplier) refreshed daily through an Apify API and an MCP server.
+- [UK Tenders Scraper](https://apify.com/publicrecords/uk-find-a-tender-scraper) - Independent pay-per-use Apify Actor returning Find a Tender notice metadata, buyer, CPV and source links as JSON, with API and MCP access.
 
 ## Contributing
 
