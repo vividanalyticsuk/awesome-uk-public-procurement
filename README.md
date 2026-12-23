@@ -72,7 +72,7 @@ Canonical registers used to resolve UK contracting authorities and winning suppl
 
 ## Contributing
 
-Contributions are welcome. Please open an issue or pull request adding genuinely useful UK procurement data sources, OCDS open-source libraries, official registers, or reproducible open datasets. Commercial entries should be concise, factual, and free of promotional claims.
+Contributions are welcome. Before opening a pull request, please star this repository and read [CONTRIBUTING.md](CONTRIBUTING.md). Please submit genuinely useful UK procurement data sources, OCDS open-source libraries, official registers, or reproducible open datasets. Commercial entries should be concise, factual, and free of promotional claims.
 
 ## Licence
 
