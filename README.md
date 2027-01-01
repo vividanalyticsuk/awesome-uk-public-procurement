@@ -33,6 +33,7 @@ A curated list of official UK public-procurement portals, Open Contracting Data 
 - [open-contracting/ocds-merge](https://github.com/open-contracting/ocds-merge) - Reference Python library for compiling sequential OCDS releases into a compiled release record.
 - [open-contracting/cardinal-rs](https://github.com/open-contracting/cardinal-rs) - Fast Rust CLI for computing procurement competition and red-flag indicators from OCDS JSON.
 - [Open Contracting Partnership Data & Tools](https://www.open-contracting.org/data-tools/) - Global registry of OCDS publishers, analytical tools, and open-contracting case studies.
+- [UK Public Data SDK](https://github.com/kjgservices/uk-public-data-sdk) - MIT-licensed, zero-dependency Python and Node.js clients and command line tool for the KG SERVICES Data API, returning live UK Find a Tender and Contracts Finder notices and EU TED notices with buyer, stage, CPV codes, value and deadline.
 
 ## UK Public-Sector & Entity Registers
 
